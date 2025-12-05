@@ -1,0 +1,5 @@
+{
+  "name": "LoanAdvisor Agent",
+  "description": "A multilingual AI banking assistant for loan eligibility, EMI calculations, and document checklists.",
+  "requestFramePermissions": []
+}
